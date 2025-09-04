@@ -1,0 +1,17 @@
+{
+  "name": "secret-project",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "repository": "https://github.com/meisam-ahmadi-au/secret-project.git",
+  "author": "meisam.ahmadi <meisam.ahmadi@entaingroup.com.au>",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "packageManager": "yarn@1.22.22",
+  "scripts": {
+    "build": "yarn workspaces run build",
+    "test": "yarn workspaces run test"
+  }
+}
